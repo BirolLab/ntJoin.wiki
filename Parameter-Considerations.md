@@ -1,0 +1,2 @@
+* We recommend setting the reference weight(s) to be higher than the target weight, unless you trust each of the input references and target equally
+* If you are using a reference-grade assembly as the reference, set `n=2`, otherwise use the default `n=1`
